@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+red-chart-analysis/data/eu*
+red-chart-analysis/results/*
+red-chart-analysis/modules/*
+red-chart-analysis/build/redchart
+redchart/build/*
+!redchart/build/ReadMe.txt
+*.csv.tmp
+*.vscode*
+*.o
+*.d
+.claude/*
